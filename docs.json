@@ -2,72 +2,170 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "Rody O'Brien Legal Education Help Centre",
+  "description": "Help with CPD seminars and FE-1 courses from Rody O'Brien Legal Education: logging in, certificates, classes and payment.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
-  },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
+    "primary": "#2E5339",
+    "light": "#8CC09C",
+    "dark": "#203A28"
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/assets/logos/logo.svg",
+    "dark": "/assets/logos/logo-light.svg",
+    "href": "https://rodyobrien.com"
+  },
+  "favicon": "/assets/logos/favicon.png",
+  "appearance": {
+    "default": "light"
+  },
+  "background": {
+    "color": {
+      "light": "#F5F4EE",
+      "dark": "#172A1D"
+    }
+  },
+  "fonts": {
+    "heading": {
+      "family": "Fraunces",
+      "weight": 600
+    },
+    "body": {
+      "family": "Plus Jakarta Sans"
+    }
+  },
+  "icons": {
+    "library": "lucide"
+  },
+  "search": {
+    "prompt": "Search the help centre"
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "label": "rodyobrien.com",
+        "href": "https://rodyobrien.com"
+      },
+      {
+        "label": "Contact",
+        "href": "/support/contact"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Log in",
+      "href": "https://learn.rodyobrien.com"
     }
   },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+  "navigation": {
+    "groups": [
+      {
+        "group": "Help centre",
+        "pages": [
+          "index",
+          "support/contact"
+        ]
+      },
+      {
+        "group": "CPD seminars",
+        "pages": [
+          "cpd/about",
+          "cpd/logging-in",
+          "cpd/getting-your-certificate",
+          "cpd/your-certificate",
+          "cpd/common-problems"
+        ]
+      },
+      {
+        "group": "FE-1 courses",
+        "pages": [
+          "fe1/how-classes-work",
+          "fe1/moodle",
+          "fe1/enrolling",
+          "fe1/payment",
+          "fe1/cancelling",
+          "fe1/one-to-one",
+          "fe1/common-problems"
+        ]
+      }
     ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "website": "https://rodyobrien.com"
+    },
+    "links": [
+      {
+        "header": "Rody O'Brien Legal Education",
+        "items": [
+          {
+            "label": "CPD platform",
+            "href": "https://learn.rodyobrien.com"
+          },
+          {
+            "label": "FE-1 courses",
+            "href": "https://rodyobrien.com/fe1/"
+          },
+          {
+            "label": "Verify a certificate",
+            "href": "https://cpd.rodyobrien.com/verify"
+          },
+          {
+            "label": "Contact",
+            "href": "https://rodyobrien.com/contact/"
+          }
+        ]
+      },
+      {
+        "header": "Legal",
+        "items": [
+          {
+            "label": "Terms and conditions",
+            "href": "https://rodyobrien.com/terms/"
+          },
+          {
+            "label": "FE-1 group course terms",
+            "href": "https://rodyobrien.com/fe1-group-terms/"
+          },
+          {
+            "label": "Privacy",
+            "href": "https://rodyobrien.com/privacy/"
+          }
+        ]
+      }
+    ]
+  },
+  "seo": {
+    "indexing": "navigable",
+    "metatags": {
+      "og:site_name": "Rody O'Brien Legal Education Help Centre",
+      "og:locale": "en_IE",
+      "canonical": "https://rodyobrien.com/help"
+    }
+  },
+  "errors": {
+    "404": {
+      "redirect": false,
+      "title": "We couldn't find that page",
+      "description": "Try the search, go back to the [help centre home](/) or [contact us](/support/contact)."
+    }
+  },
+  "redirects": [
+    {
+      "source": "/contact",
+      "destination": "/support/contact"
+    },
+    {
+      "source": "/cpd",
+      "destination": "/cpd/about"
+    },
+    {
+      "source": "/fe1",
+      "destination": "/fe1/how-classes-work"
+    }
+  ],
+  "integrations": {
+    "telemetry": {
+      "enabled": false
     }
   }
 }

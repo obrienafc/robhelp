@@ -1,0 +1,10 @@
+/* Rody O'Brien Legal Education Help Centre. Matches rodyobrien.com: Fraunces headings, Plus Jakarta Sans body.
+   Target Mintlify's stable hooks (#ids, [data-*]) only; generated class names change between releases. */
+
+#content-area h1,
+#content-area h2,
+#content-area h3,
+#page-title {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
