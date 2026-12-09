@@ -10,7 +10,7 @@ Solicitors taking CPD seminars, and FE-1 students (often working full time). Nei
 
 - Do not invent facts: prices, CPD point values, reply times, platform features or policies. Take them from rodyobrien.com, the platform itself, or the user.
 - FE-1 facts (price, payment, cooling-off, transfers, access) come from rodyobrien.com/fe1/ and the FE-1 group and one-to-one terms. If the terms change, update `fe1/`.
-- `grep -rn "REVIEW:"` lists facts still to confirm.
+- `grep -rn "REVIEW:"` lists facts still to confirm (none as of 9 Dec 2026). Group classes: Zoom link on Moodle. One-to-one: Zoom link by email. Card changes: email fe1@ for a Stripe link.
 - Contact: cpd@rodyobrien.com, fe1@rodyobrien.com, (01) 539 4180. Hours: Monday to Friday, 9am to 6pm, closed weekends and bank holidays.
 - Served under the /help base path: link pages by their path (`/fe1/payment`), never with a `/help` prefix.
 - Learner platform: https://learn.rodyobrien.com. Certificate checker: https://cpd.rodyobrien.com/verify.
