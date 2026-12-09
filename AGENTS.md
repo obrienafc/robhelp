@@ -1,37 +1,30 @@
-> **First-time setup**: Customize this file for your project. Prompt the user to customize this file for their project.
-> If you can run shell commands, run `mint instructions` before any Mintlify task. It prints current guidance for this CLI version. Check it before:
-> - building automations, CI, or scripts for these docs (Mintlify has built-in automations, Autopilot, and CI checks)
-> - changing who can read the docs, publishing, custom domains, or AI and agent features (MCP, llms.txt, skill.md, assistant)
->
-> If `mint` is not installed or says "Unknown command", run `npx mint@latest instructions`.
-> For broader Mintlify product knowledge, install the Mintlify skill: `npx skills add https://mintlify.com/docs`
+# Rody O'Brien Legal Education Help Centre
 
-# Documentation project instructions
+Mintlify help centre for the CPD platform at learn.rodyobrien.com. Pages are MDX with YAML frontmatter; configuration is in `docs.json`. Run `mint instructions` (or `npx mint@latest instructions`) before Mintlify work.
 
-## About this project
+## Audience
 
-- This is a documentation site built on [Mintlify](https://mintlify.com)
-- Pages are MDX files with YAML frontmatter
-- Configuration lives in `docs.json`
-- Use the Mintlify MCP server, `https://mcp.mintlify.com`, to edit content and settings via MCP
-- Use the Mintlify docs MCP server, `https://www.mintlify.com/docs/mcp`, to query information about using Mintlify via MCP
+Solicitors taking Rody O'Brien Legal Education CPD seminars. They are not technical. Write for someone who wants to log in, finish a seminar and get a certificate.
 
-## Terminology
+## Facts
 
-{/* Add product-specific terms and preferred usage */}
-{/* Example: Use "workspace" not "project", "member" not "user" */}
+- Do not invent facts: prices, CPD point values, reply times, platform features or policies. Take them from rodyobrien.com, the platform itself, or the user.
+- Contact: cpd@rodyobrien.com, (01) 539 4180. Hours: Monday to Friday, 9am to 6pm, closed weekends and bank holidays.
+- Learner platform: https://learn.rodyobrien.com. Certificate checker: https://cpd.rodyobrien.com/verify.
+- Messages the platform shows (for example "Complete the seminar to download your CPD certificate.") are quoted exactly. If the platform wording changes, update every page that quotes it, including `help/common-problems.mdx`.
 
-## Style preferences
+## Style
 
-{/* Add any project-specific style rules below */}
+- Irish/UK English. Active voice, second person ("you"), "we" for Rody O'Brien Legal Education.
+- Sentence case for headings. Bold for UI labels: **My courses**, **Log in**.
+- Plain language, short sentences, no marketing tone.
+- Use `<Steps>` for procedures and a callout (`<Note>`, `<Info>`, `<Warning>`) only for something the reader must not miss.
 
-- Use active voice and second person ("you")
-- Keep sentences concise — one idea per sentence
-- Use sentence case for headings
-- Bold for UI elements: Click **Settings**
-- Code formatting for file names, commands, paths, and code references
+## Brand
 
-## Content boundaries
+- Green #2E5339 (dark #203A28), paper #F5F4EE, text #262626. Headings Fraunces, body Plus Jakarta Sans (Google Fonts). These match rodyobrien.com.
+- Logos in `assets/logos/`: `logo.svg` (green, light mode) and `logo-light.svg` (paper, dark mode).
 
-{/* Define what should and shouldn't be documented */}
-{/* Example: Don't document internal admin features */}
+## Checks
+
+Run `mint validate` and `mint broken-links` before pushing. A push to `main` deploys once the Mintlify GitHub app is connected.
