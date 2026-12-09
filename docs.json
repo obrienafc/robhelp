@@ -3,7 +3,7 @@
   "theme": "mint",
   "version": 2,
   "name": "Rody O'Brien Legal Education Help Centre",
-  "description": "Help with the Rody O'Brien Legal Education CPD platform at learn.rodyobrien.com: logging in, taking seminars and downloading your CPD certificate.",
+  "description": "Help with CPD seminars and FE-1 courses from Rody O'Brien Legal Education: logging in, certificates, classes and payment.",
   "colors": {
     "primary": "#2E5339",
     "light": "#8CC09C",
@@ -47,7 +47,7 @@
       },
       {
         "label": "Contact",
-        "href": "/help/contact"
+        "href": "/support/contact"
       }
     ],
     "primary": {
@@ -59,24 +59,32 @@
   "navigation": {
     "groups": [
       {
-        "group": "CPD platform",
+        "group": "Help centre",
         "pages": [
           "index",
-          "getting-started/logging-in"
+          "support/contact"
         ]
       },
       {
-        "group": "Seminars and certificates",
+        "group": "CPD seminars",
         "pages": [
-          "certificates/getting-your-certificate",
-          "certificates/your-certificate"
+          "cpd/about",
+          "cpd/logging-in",
+          "cpd/getting-your-certificate",
+          "cpd/your-certificate",
+          "cpd/common-problems"
         ]
       },
       {
-        "group": "Help",
+        "group": "FE-1 courses",
         "pages": [
-          "help/common-problems",
-          "help/contact"
+          "fe1/how-classes-work",
+          "fe1/moodle",
+          "fe1/enrolling",
+          "fe1/payment",
+          "fe1/cancelling",
+          "fe1/one-to-one",
+          "fe1/common-problems"
         ]
       }
     ]
@@ -92,6 +100,10 @@
           {
             "label": "CPD platform",
             "href": "https://learn.rodyobrien.com"
+          },
+          {
+            "label": "FE-1 courses",
+            "href": "https://rodyobrien.com/fe1/"
           },
           {
             "label": "Verify a certificate",
@@ -111,6 +123,10 @@
             "href": "https://rodyobrien.com/terms/"
           },
           {
+            "label": "FE-1 group course terms",
+            "href": "https://rodyobrien.com/fe1-group-terms/"
+          },
+          {
             "label": "Privacy",
             "href": "https://rodyobrien.com/privacy/"
           }
@@ -122,24 +138,29 @@
     "indexing": "navigable",
     "metatags": {
       "og:site_name": "Rody O'Brien Legal Education Help Centre",
-      "og:locale": "en_IE"
+      "og:locale": "en_IE",
+      "canonical": "https://rodyobrien.com/help"
     }
   },
   "errors": {
     "404": {
       "redirect": false,
       "title": "We couldn't find that page",
-      "description": "Try the search, go back to the [help centre home](/) or [contact us](/help/contact)."
+      "description": "Try the search, go back to the [help centre home](/) or [contact us](/support/contact)."
     }
   },
   "redirects": [
     {
       "source": "/contact",
-      "destination": "/help/contact"
+      "destination": "/support/contact"
     },
     {
-      "source": "/certificates",
-      "destination": "/certificates/getting-your-certificate"
+      "source": "/cpd",
+      "destination": "/cpd/about"
+    },
+    {
+      "source": "/fe1",
+      "destination": "/fe1/how-classes-work"
     }
   ],
   "integrations": {

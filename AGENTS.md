@@ -1,17 +1,20 @@
 # Rody O'Brien Legal Education Help Centre
 
-Mintlify help centre for the CPD platform at learn.rodyobrien.com. Pages are MDX with YAML frontmatter; configuration is in `docs.json`. Run `mint instructions` (or `npx mint@latest instructions`) before Mintlify work.
+Mintlify help centre for Rody O'Brien Legal Education learners: CPD seminars (`cpd/`) and FE-1 courses (`fe1/`), served at https://rodyobrien.com/help. Pages are MDX with YAML frontmatter; configuration is in `docs.json`. Run `mint instructions` (or `npx mint@latest instructions`) before Mintlify work.
 
 ## Audience
 
-Solicitors taking Rody O'Brien Legal Education CPD seminars. They are not technical. Write for someone who wants to log in, finish a seminar and get a certificate.
+Solicitors taking CPD seminars, and FE-1 students (often working full time). Neither group is technical. Write for someone who wants to log in, find their notes or certificate, or sort out a payment.
 
 ## Facts
 
 - Do not invent facts: prices, CPD point values, reply times, platform features or policies. Take them from rodyobrien.com, the platform itself, or the user.
-- Contact: cpd@rodyobrien.com, (01) 539 4180. Hours: Monday to Friday, 9am to 6pm, closed weekends and bank holidays.
+- FE-1 facts (price, payment, cooling-off, transfers, access) come from rodyobrien.com/fe1/ and the FE-1 group and one-to-one terms. If the terms change, update `fe1/`.
+- `grep -rn "REVIEW:"` lists facts still to confirm.
+- Contact: cpd@rodyobrien.com, fe1@rodyobrien.com, (01) 539 4180. Hours: Monday to Friday, 9am to 6pm, closed weekends and bank holidays.
+- Served under the /help base path: link pages by their path (`/fe1/payment`), never with a `/help` prefix.
 - Learner platform: https://learn.rodyobrien.com. Certificate checker: https://cpd.rodyobrien.com/verify.
-- Messages the platform shows (for example "Complete the seminar to download your CPD certificate.") are quoted exactly. If the platform wording changes, update every page that quotes it, including `help/common-problems.mdx`.
+- Messages the platform shows (for example "Complete the seminar to download your CPD certificate.") are quoted exactly. If the platform wording changes, update every page that quotes it, including `cpd/common-problems.mdx`.
 
 ## Style
 
